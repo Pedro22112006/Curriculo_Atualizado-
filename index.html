@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Pedro Gustavo Hech · Currículo Dev</title>
+  <!-- Google Fonts + Font Awesome (ícones modernos) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="print-toolbar">
+  <button class="btn-print" id="printPDFbtn"><i class="fas fa-file-pdf"></i> Salvar como PDF / Imprimir</button>
+  <button class="btn-darkmode" id="darkModeBtn"><i class="fas fa-moon"></i> Modo Escuro</button>
+</div>
+
+<div class="resume-card" id="resumeContainer">
+  <div class="resume-grid">
+    <!-- LADO ESQUERDO: perfil + contato + técnicos + soft + idiomas -->
+    <aside class="sidebar">
+      <div class="profile">
+        <h1>Pedro Gustavo Hech</h1>
+        <div class="profile-tag">Técnico em Informática · Desenvolvedor em formação</div>
+      </div>
+
+      <div class="contact-info">
+        <div class="contact-item"><i class="fas fa-envelope"></i> <a href="mailto:hechpedrogustavo@gmail.com">hechpedrogustavo@gmail.com</a></div>
+        <div class="contact-item"><i class="fas fa-phone-alt"></i> <span>(19) 99949-3968</span></div>
+        <div class="contact-item"><i class="fas fa-birthday-cake"></i> <span>19 anos · 22/11/2006</span></div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i> <span>Piracicaba - SP</span></div>
+        <div class="contact-item"><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/pedro-gustavo-hech-339551301" target="_blank">linkedin.com/in/pedro-gustavo-hech-339551301</a></div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3><i class="fas fa-code"></i> Conhecimentos Técnicos</h3>
+        <div class="tech-tags" id="techTagsContainer">
+          <!-- tags serão inseridas via JS para facilitar manutenção, mas já deixamos estrutura -->
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3><i class="fas fa-brain"></i> Soft Skills</h3>
+        <ul class="soft-skill-list" id="softSkillsList">
+          <!-- soft skills via JS -->
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3><i class="fas fa-language"></i> Idiomas</h3>
+        <div class="lang-item" id="idiomasContainer"></div>
+      </div>
+      
+      <div class="sidebar-section">
+        <h3><i class="fas fa-certificate"></i> Cursos Extras</h3>
+        <ul class="soft-skill-list" id="cursosExtrasList"></ul>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL: experiência, formação, projetos, etc -->
+    <main class="main-content">
+      <!-- RESUMO profissional -->
+      <div class="section">
+        <div class="section-title"><i class="fas fa-user-astronaut"></i> <span>Sobre</span></div>
+        <p style="font-size: 0.92rem; line-height: 1.5; color: var(--text-color);" id="sobreTexto">Técnico de Informática com experiência em suporte, manutenção e desenvolvimento de pequenos projetos. Busco primeira oportunidade na área de tecnologia para aplicar conhecimentos em C, Java, JavaScript e IoT. Iniciando Engenharia de Software em 2026. Foco, comunicação e aprendizado contínuo.</p>
+      </div>
+
+      <!-- EXPERIÊNCIA PROFISSIONAL -->
+      <div class="section">
+        <div class="section-title"><i class="fas fa-briefcase"></i> <span>Experiência</span></div>
+        <div id="experienciaContainer"></div>
+      </div>
+
+      <!-- FORMAÇÃO -->
+      <div class="section">
+        <div class="section-title"><i class="fas fa-graduation-cap"></i> <span>Formação</span></div>
+        <div id="formacaoContainer"></div>
+      </div>
+
+      <!-- PROJETOS -->
+      <div class="section">
+        <div class="section-title"><i class="fas fa-laptop-code"></i> <span>Projetos & Portfólio</span></div>
+        <div id="projetosContainer"></div>
+      </div>
+
+      <!-- INFORMAÇÕES ADICIONAIS + DIFERENCIAIS -->
+      <div class="extra-info" id="extraInfoContainer"></div>
+
+      <!-- BOTÃO DO LINKEDIN ADICIONADO AQUI -->
+      <div style="text-align: center; margin-top: 1.5rem;">
+        <a href="https://www.linkedin.com/in/pedro-gustavo-hech-339551301" target="_blank" style="background: #0077b5; color: white; padding: 0.6rem 1.2rem; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; transition: transform 0.2s, background 0.2s;" onmouseover="this.style.background='#005e8c'; this.style.transform='scale(1.02)';" onmouseout="this.style.background='#0077b5'; this.style.transform='scale(1)';"> 
+          <i class="fab fa-linkedin"></i> Conecte-se comigo no LinkedIn
+        </a>
+      </div>
+
+      <div style="margin-top: 0.6rem; font-size: 0.75rem; text-align: right; color: var(--text-light);" id="footerAtualizacao">
+        <i class="fas fa-sync-alt"></i> Atualizado 2026 · Pronto para novos desafios
+      </div>
+    </main>
+  </div>
+</div>
+<footer>
+  <i class="fas fa-print"></i> Utilize os botões acima para alternar modo escuro ou gerar PDF.
+</footer>
+
+<!-- Biblioteca QR Code (caso use) -->
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+<!-- JavaScript externo -->
+<script src="script.js"></script>
+</body>
+</html>
